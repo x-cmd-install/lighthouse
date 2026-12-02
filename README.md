@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v8.3.3` (2026-11-09)
+- **Latest**: `v8.4.0-rc.1` (2026-11-09)
 - **Last commit**: 2026-11-09
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,501 · **Forks**: 1,115 · **Open issues**: 2,645 · **Contributors**: 256
+- **Stars**: 3,502 · **Forks**: 1,113 · **Open issues**: 2,645 · **Contributors**: 255
 
 ## Totals (cumulative)
 
-- **Releases**: 132 · **Merged PRs**: 3225 · **Open PRs**: 136 · **Closed issues**: 2191 · **Open issues**: 454 · **Commits**: 7845
+- **Releases**: 133 · **Merged PRs**: 3229 · **Open PRs**: 143 · **Closed issues**: 2191 · **Open issues**: 454 · **Commits**: 7845
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 32 | 41 | 12 | 12 | 3 |
-| last60d | 2026-10-02 | 5 | 120 | 86 | 23 | 25 | 72 |
-| 90d | 2026-09-02 | 7 | 186 | 103 | 39 | 47 | 156 |
-| last180d | 2026-06-04 | 10 | 366 | 126 | 70 | 75 | 333 |
-| 360d | 2025-12-06 | 14 | 656 | 134 | 138 | 115 | 627 |
-| last720d | 2024-12-11 | 30 | 1327 | 136 | 417 | 210 | 1292 |
+| 30d | 2026-11-02 | 2 | 34 | 52 | 12 | 11 | 0 |
+| last60d | 2026-10-03 | 6 | 123 | 97 | 23 | 25 | 0 |
+| 90d | 2026-09-03 | 8 | 188 | 112 | 38 | 46 | 0 |
+| last180d | 2026-06-05 | 11 | 368 | 133 | 68 | 75 | 0 |
+| 360d | 2025-12-07 | 15 | 659 | 141 | 138 | 115 | 0 |
+| last720d | 2024-12-12 | 31 | 1329 | 143 | 417 | 209 | 1290 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for lighthouse lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:53:53Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:04:09Z._
