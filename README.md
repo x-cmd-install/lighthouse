@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,504 · **Forks**: 1,118 · **Open issues**: 2,669 · **Contributors**: 256
+- **Stars**: 3,504 · **Forks**: 1,119 · **Open issues**: 2,670 · **Contributors**: 256
 
 ## Totals (cumulative)
 
-- **Releases**: 134 · **Merged PRs**: 3268 · **Open PRs**: 143 · **Closed issues**: 2196 · **Open issues**: 473 · **Commits**: 7845
+- **Releases**: 134 · **Merged PRs**: 3272 · **Open PRs**: 142 · **Closed issues**: 2197 · **Open issues**: 473 · **Commits**: 7845
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 46 | 58 | 10 | 28 | 0 |
-| last60d | 2026-10-19 | 7 | 103 | 83 | 18 | 42 | 13 |
-| 90d | 2026-09-19 | 9 | 199 | 107 | 32 | 55 | 117 |
-| last180d | 2026-06-21 | 12 | 380 | 132 | 69 | 93 | 303 |
-| 360d | 2025-12-23 | 16 | 679 | 141 | 139 | 130 | 613 |
-| last720d | 2024-12-28 | 31 | 1356 | 143 | 406 | 229 | 1262 |
+| 30d | 2026-11-19 | 2 | 49 | 58 | 11 | 28 | 0 |
+| last60d | 2026-10-20 | 6 | 99 | 82 | 19 | 42 | 13 |
+| 90d | 2026-09-20 | 9 | 202 | 107 | 33 | 55 | 117 |
+| last180d | 2026-06-22 | 12 | 378 | 131 | 70 | 93 | 303 |
+| 360d | 2025-12-24 | 16 | 683 | 140 | 140 | 130 | 613 |
+| last720d | 2024-12-29 | 31 | 1360 | 142 | 406 | 229 | 1262 |
 
 ## Release assets
 
@@ -76,16 +76,6 @@ Lowest-scoring checks:
 | [lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz) | 30.0 MiB | `native/linux/x64/glibc` |
 | [lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **35** distros on [repology.org](https://repology.org/project/lighthouse). **1** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `8.3.3` | ⚠️ outdated |
-| Nix unstable | `8.2.3` | ⚠️ outdated |
-| Alpine edge | `8.2.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for lighthouse lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lighthouse` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +85,4 @@ Install metadata for lighthouse lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:28:17Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:17:44Z._
