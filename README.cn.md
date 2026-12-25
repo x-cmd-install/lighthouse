@@ -14,14 +14,14 @@ x install lighthouse
 
 ## 代码洞察
 
-合计: **342,029** 行代码（覆盖前 5 种语言、共 **1149** 个文件）。
+合计: **352,128** 行代码（覆盖前 5 种语言、共 **1150** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 328,203 | 19,470 | 40,141 | 971 |
-| Json | 8,292 | 0 | 1 | 16 |
-| Toml | 2,723 | 96 | 248 | 99 |
-| Yaml | 1,419 | 1,306 | 317 | 49 |
+| Rust | 338,235 | 19,873 | 40,987 | 970 |
+| Json | 8,294 | 0 | 1 | 18 |
+| Toml | 2,753 | 94 | 252 | 99 |
+| Yaml | 1,433 | 1,297 | 314 | 49 |
 | Sh | 709 | 143 | 168 | 14 |
 
 ## OpenSSF Scorecard 评分
@@ -42,39 +42,39 @@ x install lighthouse
 
 ## 发布
 
-- **最新版本**: `v8.4.0-rc.2` (2026-11-09)
-- **最近提交**: 2026-11-09
+- **最新版本**: `v9.0.0` (2026-12-25)
+- **最近提交**: 2026-12-25
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 3,504 · **Fork**: 1,121 · **开放 issue**: 2,677 · **贡献者**: 256
+- **Star**: 3,504 · **Fork**: 1,121 · **开放 issue**: 2,679 · **贡献者**: 266
 
 ## 累计统计
 
-- **发布数**: 134 · **已合并 PR**: 3283 · **开放 PR**: 145 · **已关闭 issue**: 2199 · **开放 issue**: 478 · **提交数**: 7845
+- **发布数**: 135 · **已合并 PR**: 3290 · **开放 PR**: 142 · **已关闭 issue**: 2203 · **开放 issue**: 476 · **提交数**: 7993
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 49 | 61 | 12 | 32 | 0 |
-| last60d | 2026-10-25 | 3 | 98 | 81 | 18 | 47 | 9 |
-| 90d | 2026-09-25 | 9 | 202 | 109 | 31 | 60 | 107 |
-| last180d | 2026-06-27 | 11 | 381 | 131 | 68 | 95 | 290 |
-| 360d | 2025-12-29 | 16 | 693 | 143 | 142 | 135 | 612 |
-| last720d | 2025-01-03 | 31 | 1367 | 145 | 408 | 234 | 1262 |
+| 30d | 2026-11-25 | 3 | 55 | 58 | 4 | 34 | 72 |
+| last60d | 2026-10-26 | 4 | 103 | 79 | 19 | 46 | 128 |
+| 90d | 2026-09-26 | 10 | 208 | 106 | 33 | 60 | 252 |
+| last180d | 2026-06-28 | 12 | 388 | 128 | 70 | 95 | 435 |
+| 360d | 2025-12-30 | 17 | 699 | 140 | 143 | 134 | 757 |
+| last720d | 2025-01-04 | 32 | 1374 | 142 | 411 | 233 | 1409 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [lighthouse-v8.3.3-aarch64-apple-darwin.tar.gz](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-aarch64-apple-darwin.tar.gz) | 25.7 MiB | `native/darwin/arm64` |
-| [lighthouse-v8.3.3-aarch64-apple-darwin.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-aarch64-apple-darwin.tar.gz.asc) | 870 B | `native/darwin/arm64` |
-| [lighthouse-v8.3.3-aarch64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-aarch64-unknown-linux-gnu.tar.gz) | 28.4 MiB | `native/linux/arm64/glibc` |
-| [lighthouse-v8.3.3-aarch64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-aarch64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/arm64/glibc` |
-| [lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz) | 30.0 MiB | `native/linux/x64/glibc` |
-| [lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/x64/glibc` |
+| [lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz) | 25.7 MiB | `native/darwin/arm64` |
+| [lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz.asc) | 870 B | `native/darwin/arm64` |
+| [lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz) | 28.2 MiB | `native/linux/arm64/glibc` |
+| [lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/arm64/glibc` |
+| [lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz) | 29.8 MiB | `native/linux/x64/glibc` |
+| [lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/x64/glibc` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ lighthouse 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:13:04Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:07:39Z._

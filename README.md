@@ -14,14 +14,14 @@ x install lighthouse
 
 ## Code insight
 
-Total: **342,029** lines of code across **1149** files in the top 5 languages.
+Total: **352,128** lines of code across **1150** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 328,203 | 19,470 | 40,141 | 971 |
-| Json | 8,292 | 0 | 1 | 16 |
-| Toml | 2,723 | 96 | 248 | 99 |
-| Yaml | 1,419 | 1,306 | 317 | 49 |
+| Rust | 338,235 | 19,873 | 40,987 | 970 |
+| Json | 8,294 | 0 | 1 | 18 |
+| Toml | 2,753 | 94 | 252 | 99 |
+| Yaml | 1,433 | 1,297 | 314 | 49 |
 | Sh | 709 | 143 | 168 | 14 |
 
 ## OpenSSF Scorecard
@@ -42,39 +42,39 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v8.4.0-rc.2` (2026-11-09)
-- **Last commit**: 2026-11-09
+- **Latest**: `v9.0.0` (2026-12-25)
+- **Last commit**: 2026-12-25
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,504 · **Forks**: 1,121 · **Open issues**: 2,677 · **Contributors**: 256
+- **Stars**: 3,504 · **Forks**: 1,121 · **Open issues**: 2,679 · **Contributors**: 266
 
 ## Totals (cumulative)
 
-- **Releases**: 134 · **Merged PRs**: 3283 · **Open PRs**: 145 · **Closed issues**: 2199 · **Open issues**: 478 · **Commits**: 7845
+- **Releases**: 135 · **Merged PRs**: 3290 · **Open PRs**: 142 · **Closed issues**: 2203 · **Open issues**: 476 · **Commits**: 7993
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 49 | 61 | 12 | 32 | 0 |
-| last60d | 2026-10-25 | 3 | 98 | 81 | 18 | 47 | 9 |
-| 90d | 2026-09-25 | 9 | 202 | 109 | 31 | 60 | 107 |
-| last180d | 2026-06-27 | 11 | 381 | 131 | 68 | 95 | 290 |
-| 360d | 2025-12-29 | 16 | 693 | 143 | 142 | 135 | 612 |
-| last720d | 2025-01-03 | 31 | 1367 | 145 | 408 | 234 | 1262 |
+| 30d | 2026-11-25 | 3 | 55 | 58 | 4 | 34 | 72 |
+| last60d | 2026-10-26 | 4 | 103 | 79 | 19 | 46 | 128 |
+| 90d | 2026-09-26 | 10 | 208 | 106 | 33 | 60 | 252 |
+| last180d | 2026-06-28 | 12 | 388 | 128 | 70 | 95 | 435 |
+| 360d | 2025-12-30 | 17 | 699 | 140 | 143 | 134 | 757 |
+| last720d | 2025-01-04 | 32 | 1374 | 142 | 411 | 233 | 1409 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [lighthouse-v8.3.3-aarch64-apple-darwin.tar.gz](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-aarch64-apple-darwin.tar.gz) | 25.7 MiB | `native/darwin/arm64` |
-| [lighthouse-v8.3.3-aarch64-apple-darwin.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-aarch64-apple-darwin.tar.gz.asc) | 870 B | `native/darwin/arm64` |
-| [lighthouse-v8.3.3-aarch64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-aarch64-unknown-linux-gnu.tar.gz) | 28.4 MiB | `native/linux/arm64/glibc` |
-| [lighthouse-v8.3.3-aarch64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-aarch64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/arm64/glibc` |
-| [lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz) | 30.0 MiB | `native/linux/x64/glibc` |
-| [lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v8.3.3/lighthouse-v8.3.3-x86_64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/x64/glibc` |
+| [lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz) | 25.7 MiB | `native/darwin/arm64` |
+| [lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz.asc) | 870 B | `native/darwin/arm64` |
+| [lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz) | 28.2 MiB | `native/linux/arm64/glibc` |
+| [lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/arm64/glibc` |
+| [lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz) | 29.8 MiB | `native/linux/x64/glibc` |
+| [lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz.asc](https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz.asc) | 833 B | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -85,4 +85,4 @@ Install metadata for lighthouse lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:13:03Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:07:36Z._
