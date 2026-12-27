@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,505 · **Forks**: 1,124 · **Open issues**: 2,686 · **Contributors**: 266
+- **Stars**: 3,505 · **Forks**: 1,125 · **Open issues**: 2,687 · **Contributors**: 266
 
 ## Totals (cumulative)
 
-- **Releases**: 135 · **Merged PRs**: 3292 · **Open PRs**: 139 · **Closed issues**: 2203 · **Open issues**: 483 · **Commits**: 7993
+- **Releases**: 135 · **Merged PRs**: 3292 · **Open PRs**: 140 · **Closed issues**: 2203 · **Open issues**: 484 · **Commits**: 7993
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 56 | 56 | 4 | 40 | 72 |
-| last60d | 2026-10-27 | 4 | 101 | 75 | 19 | 50 | 128 |
-| 90d | 2026-09-27 | 10 | 206 | 103 | 33 | 67 | 252 |
-| last180d | 2026-06-29 | 12 | 389 | 125 | 70 | 101 | 435 |
-| 360d | 2025-12-31 | 17 | 701 | 137 | 143 | 141 | 757 |
-| last720d | 2025-01-05 | 32 | 1375 | 139 | 411 | 240 | 1409 |
+| 30d | 2026-11-27 | 3 | 55 | 58 | 4 | 41 | 72 |
+| last60d | 2026-10-28 | 4 | 95 | 76 | 19 | 49 | 128 |
+| 90d | 2026-09-28 | 10 | 205 | 105 | 32 | 67 | 252 |
+| last180d | 2026-06-30 | 12 | 389 | 126 | 70 | 102 | 435 |
+| 360d | 2026-01-01 | 17 | 701 | 138 | 143 | 142 | 757 |
+| last720d | 2025-01-06 | 32 | 1374 | 140 | 411 | 241 | 1409 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for lighthouse lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:58:35Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:50:43Z._
