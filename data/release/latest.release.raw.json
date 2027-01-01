@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 26959728,
       "digest": "sha256:be57362b78284464fe24106f4e7b5778e3357187c769dffc58c4b61b34c4fa73",
-      "download_count": 84,
+      "download_count": 90,
       "created_at": "2026-12-25T04:42:22Z",
       "updated_at": "2026-12-25T04:42:24Z",
       "browser_download_url": "https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 870,
       "digest": "sha256:f712e7cb8052decf368e0fe0429d5e3fefedb30e9df21de8f312614e81cc63fc",
-      "download_count": 26,
+      "download_count": 29,
       "created_at": "2026-12-25T04:42:23Z",
       "updated_at": "2026-12-25T04:42:23Z",
       "browser_download_url": "https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-apple-darwin.tar.gz.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 29590846,
       "digest": "sha256:7fab8d01ad945d21ea9aaab3aba153bab4dfd504fa333bfbc9a7e15cebf1c8a9",
-      "download_count": 133,
+      "download_count": 144,
       "created_at": "2026-12-25T04:42:23Z",
       "updated_at": "2026-12-25T04:42:24Z",
       "browser_download_url": "https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:7a4f0990c344dfd03a0b8cfc4da8ade39e0fee0d35186f383aedd3350813422c",
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2026-12-25T04:42:23Z",
       "updated_at": "2026-12-25T04:42:23Z",
       "browser_download_url": "https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-aarch64-unknown-linux-gnu.tar.gz.asc"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 31265082,
       "digest": "sha256:0cc52943815e89d5a9b221782f3ccece072b32369d245945988192854e2b5e0b",
-      "download_count": 1319,
+      "download_count": 1430,
       "created_at": "2026-12-25T04:42:23Z",
       "updated_at": "2026-12-25T04:42:25Z",
       "browser_download_url": "https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:4f0ba4de9efc98a86d58e052845759b389f9bbe52badb0f9450f48b5221cae8c",
-      "download_count": 392,
+      "download_count": 417,
       "created_at": "2026-12-25T04:42:23Z",
       "updated_at": "2026-12-25T04:42:23Z",
       "browser_download_url": "https://github.com/sigp/lighthouse/releases/download/v9.0.0/lighthouse-v9.0.0-x86_64-unknown-linux-gnu.tar.gz.asc"
